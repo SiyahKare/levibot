@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LeviBot — Telegram üzerinden izlenen yapay zekâ destekli piyasa sinyali platformu</title>
+<meta name="description" content="Telegram üzerinden izlenen yapay zekâ destekli piyasa sinyali platformu">
+<meta property="og:title" content="LeviBot — SiyahKare Laboratuvar">
+<meta property="og:description" content="Telegram üzerinden izlenen yapay zekâ destekli piyasa sinyali platformu">
+<meta property="og:url" content="https://levibot.siyahkare.com">
+<style>
+:root{--bg:#0a0a0b;--card:#131316;--line:#26262b;--txt:#ececef;--mut:#9a9aa3;--acc:#eab308}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:inherit}.wrap{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+header{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--mut)}
+header a{text-decoration:none}header b{color:var(--txt);letter-spacing:.08em}
+.hero{padding:64px 0 28px}.badge{display:inline-block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);border:1px solid var(--acc);border-radius:99px;padding:3px 12px}
+h1{font-size:clamp(36px,7vw,60px);line-height:1.05;margin:18px 0 10px}.tag{font-size:20px;color:var(--mut);margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0}.btn{text-decoration:none;border:1px solid var(--line);border-radius:10px;padding:10px 18px;font-weight:600}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:#0a0a0b}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-top:20px}
+h2{font-size:15px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);margin:0 0 12px}
+ul{margin:0;padding-left:20px}li{margin:6px 0}.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:14px}.note{color:var(--mut);font-size:14px}
+footer{margin-top:40px;font-size:13px;color:var(--mut);text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><a href="https://siyahkare.com"><b>SIYAHKARE</b></a><span>Laboratuvar</span></header>
+  <div class="hero">
+    <span class="badge">Laboratuvar · araştırma</span>
+    <h1>LeviBot</h1>
+    <p class="tag">Telegram üzerinden izlenen yapay zekâ destekli piyasa sinyali platformu</p>
+    <div class="btns">
+      <a class="btn primary" href="https://github.com/SiyahKare/levibot">GitHub deposu</a>
+      <a class="btn" href="https://siyahkare.com">SiyahKare</a>
+    </div>
+  </div>
+  <section>
+    <h2>Proje</h2>
+      <p>LeviBot, piyasa verisini sürekli toplayıp makine öğrenmesi ve kurallarla sinyal üreten bir araştırma platformu. Sinyaller ve sonuçlar bir Telegram botu ve Mini App panelinden izleniyor.</p>
+      <p>Veri toplama, sinyal motoru ve panel ayrı servisler olarak olaylar üzerinden haberleşiyor; hepsi Docker ile birlikte ayağa kalkıyor.</p>
+      <p class="note">Bu sayfa projeyi tanıtır. Bir yatırım hizmeti ya da tavsiye değildir; uygulama şu an yayında değil.</p>
+  </section>
+  <section>
+    <h2>Neler var</h2>
+    <ul>
+        <li>LightGBM tabanlı model ve kural tabanlı stratejilerin birlikte çalışması</li>
+        <li>Gerçek zamanlı özellik hesaplama ve güven puanına göre filtreleme</li>
+        <li>Redis Streams ile olay tabanlı akış</li>
+        <li>Telegram botu ve canlı panel sunan Mini App</li>
+        <li>Prometheus ve Grafana ile izleme, ClickHouse&#x27;ta kayıt</li>
+        <li>Mini App için HMAC doğrulama ve rol bazlı erişim</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Teknoloji</h2>
+    <div class="chips">
+        <span class="chip">Python</span>
+        <span class="chip">FastAPI</span>
+        <span class="chip">LightGBM</span>
+        <span class="chip">Redis</span>
+        <span class="chip">ClickHouse</span>
+        <span class="chip">React</span>
+        <span class="chip">TypeScript</span>
+        <span class="chip">Docker</span>
+    </div>
+  </section>
+  <footer>© SiyahKare · <a href="https://siyahkare.com">siyahkare.com</a></footer>
+</div>
+</body>
+</html>
