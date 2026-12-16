@@ -1896,3 +1896,10 @@ curl -s 'http://localhost:8000/events?event_type=NFT_SNIPE_CANDIDATE&limit=3' | 
 <p align="center">
   <img src="assets/panel-trades.png" alt="Trades Feed" width="720"/>
   </p>
+
+
+## 2027 documentation review
+
+Research and development software. Documented ML and event-driven architecture is not evidence of live trading performance. Before production, validate backtests, leakage, fees, slippage, exchange permissions and kill-switch behavior.
+
+Review scope: README documentation only; full source audit and build/test execution remain pending.
